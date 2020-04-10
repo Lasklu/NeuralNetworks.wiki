@@ -8,8 +8,12 @@ Entropie quantifiziert den Informationsgehalt einer Nachricht. Er deckelt also d
 
 ## Surprisal / Überraschungswert
 
-Werden Nachrichten über ihre Entropie komprimiert, so können die Daten nur noch teilweise fehlerfrei bestimmt werden. Der Rest muss vorhergesagt werden. Kann man eine Nachricht nun nicht perfekt vorhersagen, so wird dies durch den Überraschungswert quantifiziert. Kann eine Nachricht nur mit einer geringen Wahrscheinlichkeit vorhergesagt werden, so ist der Surprisal umso höher.
+Werden Nachrichten stärker, als ihre Entropie komprimiert, so können die Daten nur noch teilweise fehlerfrei bestimmt werden. Der Rest muss vorhergesagt werden. Kann man eine Nachricht nun nicht perfekt vorhersagen, so wird dies durch den Überraschungswert quantifiziert. Kann eine Nachricht nur mit einer geringen Wahrscheinlichkeit vorhergesagt werden, so ist der Surprisal umso höher.
+Die Surprisal entspricht also dem Wert der Entropie, wenn die Nachricht mit einer 100%igen Wahrscheinlichkeit vorhergesagt werden kann. Das ist dann die geringste Surprisal. 
 
 ## Crossentropy
 
-Die Crossentropy 
+Die Crossentropy von p nach q (H(p,q)) entspricht nun dem erwarteten Überraschungswert, wenn Daten mit der Wahrscheinlichkeitsverteilung q vorhergesagt werden, aber passend zu der Wahrscheinlichkeitsverteilung p erzeugt worden sind.
+Die Crossentropy ist am geringsten, wenn gilt: q = p
+
+## Kullback Leibler Divergence
