@@ -1,0 +1,1 @@
+Alle Begriffe rund um die CrossEntropy-Fehlerfunktion
