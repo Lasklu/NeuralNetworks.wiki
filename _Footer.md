@@ -17,3 +17,5 @@ Die Crossentropy von p nach q (H(p,q)) entspricht nun dem erwarteten Überraschu
 Die Crossentropy ist am geringsten, wenn gilt: q = p
 
 ## Kullback Leibler Divergence
+Die Distanz/Divergenz zwischen zwei Verteilungen p und q ist mit der Kullback-Leibler-Divergenz messbar. Diese lässt sich aus der Differenz aus der Crossentropy und der Entropy ermitteln. 
+Sie ist also die Differenz aus dem übermittelten Informationsgehalt und dem minimal möglichem Informationsgehalt.
