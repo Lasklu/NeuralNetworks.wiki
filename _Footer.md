@@ -1,22 +1,24 @@
-##  Fehlerfunktion
+## CrossEntropyLossFunction
+
+###  Fehlerfunktion
 
 Diese Fehlerfunktion (auch bekannt als log-loss) bestimmt den Fehler von einer Klassifikationsmodell, dessen Output ein Wahrscheinlichkeitswert zwischen 0 und 1 ist. Die Funktion wächst, wenn die Divergenz zwischen der vom Modell bestimmten Wahrscheinlichkeit und der wirklichen Wahrscheinlichkeit wächst. Das Ziel sollte es also (wie bei jeder Fehlerfunktion) sein, den Funktionswert zu minimieren
 
-## Entropy / Entropie
+### Entropy / Entropie
 
 Entropie quantifiziert den Informationsgehalt einer Nachricht. Er deckelt also die mögliche Kompression einer Nachricht (Wert, der bestimmt, wie weit sich eine Nachricht ohne Informationsverlust komprimieren lässt.
 
-## Surprisal / Überraschungswert
+### Surprisal / Überraschungswert
 
 Werden Nachrichten stärker, als ihre Entropie, komprimiert, so können die Daten nur noch teilweise fehlerfrei bestimmt werden. Der Rest muss vorhergesagt werden. Kann man eine Nachricht nun nicht perfekt vorhersagen, so wird dies durch den Überraschungswert quantifiziert. Kann eine Nachricht nur mit einer geringen Wahrscheinlichkeit vorhergesagt werden, so ist der Surprisal umso höher.
 Die Surprisal entspricht also dem Wert der Entropie, wenn die Nachricht mit einer 100%igen Wahrscheinlichkeit vorhergesagt werden kann. Das ist dann die geringste Surprisal. 
 
-## Crossentropy
+### Crossentropy
 
 Die Crossentropy von p nach q (H(p,q)) entspricht nun dem erwarteten Überraschungswert, wenn Daten mit der Wahrscheinlichkeitsverteilung q vorhergesagt werden, aber passend zu der Wahrscheinlichkeitsverteilung p erzeugt worden sind.
 Die Crossentropy ist am geringsten, wenn gilt: q = p
 
-## Kullback Leibler Divergence
+### Kullback Leibler Divergence
 Die Distanz/Divergenz zwischen zwei Verteilungen p und q ist mit der Kullback-Leibler-Divergenz messbar. Diese lässt sich aus der Differenz aus der Crossentropy und der Entropy ermitteln. 
 Sie ist also die Differenz aus dem übermittelten Informationsgehalt und dem minimal möglichem Informationsgehalt.
 
