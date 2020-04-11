@@ -50,12 +50,9 @@ Die Komplexität des Netzes (bei steigender Komplexität steigt die Gefahr des O
 Weight Decay ist eine Methode, um die Anzahl der Parameter eines Netzes zu regulieren.
 
 1. Komplexität der vom NN modellierten Funktion bestimmen
-
 Dabei wird die Komplexität der vom Modell bestimmten Funktion (f(x) = w^t * x (x ist der input und w der Gewichtsvektor) gemessen und bewertet. Die Idee ist hierbei, den Gewichtsvektor zu normieren: || w^2 || . Dieser stellt dann die Komplexität der modellierten Funktion dar.
 
 2. Komplexität gering halten
-
 Die Komplexität der Funktion soll nun gering gehalten wird. Dabei wird die Fehlerfunktion modifiziert:
 Zu der normalen Funktion wird nun noch der normierte Gewichtsvektor || w^2 || , als sogenannter _penalty term_ addiert.
-
 Ziel ist es jetzt nicht mehr nur den Fehler auf den Trainingsdaten zu reduzieren, sondern die Reduktion des Fehlers auf den Trainingsdaten **und** den penalty Term zu minimieren.
