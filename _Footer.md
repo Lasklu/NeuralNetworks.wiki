@@ -29,3 +29,17 @@ Die Fehlerrate, den wir auf unserem trainierten Modell erwarten, wenn wir es auf
 
 ### Training Error
 Die Fehlerrate von unserem trainierten Modell, wenn wir es auf unseren Trainingsdaten anwenden.
+
+### Overfitting
+
+Overfitting ist dann der Fall, wenn der Generalization Error deutlich höher als der Training Error ist, also die Performance des berechneten Modells auf den Trainingsdaten besser ist, als die Performance auf den Testdaten. Mit anderen Worten, werden also die Trainingsdaten auswendig gelernt.
+
+### Komplexität eines Netzes
+
+Die Komplexität des Netzes (bei steigender Komplexität steigt die Gefahr des Overfittings) hängt vereinfacht gesprochen zu einem großen Anteil von folgenden Faktoren ab:
+
+* Je höher die Zahl der tuneable Parametern ist, desto höher die Komplexität / die Gefahr des Overfittings
+
+* Die von den Parametern angenommenen Werte (wenn die Gewichte des NN einen größeren Wertebereich besitzen, steigt die Gefahr des Overfittings)
+
+* Die Größe des Trainingsdatensatzes (Anzahl der Einträge)
