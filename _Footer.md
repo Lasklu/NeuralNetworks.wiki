@@ -58,4 +58,5 @@ Zu der normalen Funktion wird nun noch der normierte Gewichtsvektor || w^2 || , 
 Ziel ist es jetzt nicht mehr nur den Fehler auf den Trainingsdaten zu reduzieren, sondern die Reduktion des Fehlers auf den Trainingsdaten **und** den penalty Term zu minimieren.
 
 ### Droput 
-Dropout schmeißt Neuronen raus. Alles weitere werde ich morgen lesen, sonst gibt es morgen kein Frühstück! Grüße!
+
+# Dropout schmeißt Neuronen raus. Alles weitere werde ich morgen lesen, sonst gibt es morgen kein Frühstück! Grüße!
