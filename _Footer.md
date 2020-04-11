@@ -23,9 +23,7 @@ Sie ist also die Differenz aus dem übermittelten Informationsgehalt und dem min
 ## Generalizationerror vs. Trainingerror
 
 ### Generalization Error
-
 Die Fehlerrate, den wir auf unserem trainierten Modell erwarten, wenn wir es auf unbekannte Daten anwenden.
 
 ### Training Error
-
 Die Fehlerrate von unserem trainierten Modell, wenn wir es auf unseren Trainingsdaten anwenden.
