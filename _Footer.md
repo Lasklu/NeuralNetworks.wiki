@@ -19,3 +19,13 @@ Die Crossentropy ist am geringsten, wenn gilt: q = p
 ## Kullback Leibler Divergence
 Die Distanz/Divergenz zwischen zwei Verteilungen p und q ist mit der Kullback-Leibler-Divergenz messbar. Diese lässt sich aus der Differenz aus der Crossentropy und der Entropy ermitteln. 
 Sie ist also die Differenz aus dem übermittelten Informationsgehalt und dem minimal möglichem Informationsgehalt.
+
+## Generalizationerror vs. Trainingerror
+
+### Generalization Error
+
+Die Fehlerrate, den wir auf unserem trainierten Modell erwarten, wenn wir es auf unbekannte Daten anwenden.
+
+### Training Error
+
+Die Fehlerrate von unserem trainierten Modell, wenn wir es auf unseren Trainingsdaten anwenden.
