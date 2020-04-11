@@ -42,4 +42,4 @@ Die Komplexität des Netzes (bei steigender Komplexität steigt die Gefahr des O
 
 * Die von den Parametern angenommenen Werte (wenn die Gewichte des NN einen größeren Wertebereich besitzen, steigt die Gefahr des Overfittings)
 
-* Die Größe des Trainingsdatensatzes (Anzahl der Einträge)
+* Die Größe des Trainingsdatensatzes (Anzahl der Einträge --> je weniger Einträge, desto leichter das Auswendiglernen, also desto größer das Risiko des Overfittings)
