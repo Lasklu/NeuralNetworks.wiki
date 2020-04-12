@@ -30,6 +30,10 @@ Die Fehlerrate, den wir auf unserem trainierten Modell erwarten, wenn wir es auf
 ### Training Error
 Die Fehlerrate von unserem trainierten Modell, wenn wir es auf unseren Trainingsdaten anwenden.
 
+###Generalization Gap
+
+Das ist einfach nur der Abstand zwischen dem Training Error und Generalization Error. So kann overfit erkannt werden.
+
 ### Overfitting
 
 Overfitting ist dann der Fall, wenn der Generalization Error deutlich höher als der Training Error ist, also die Performance des berechneten Modells auf den Trainingsdaten besser ist, als die Performance auf den Testdaten. Mit anderen Worten, werden also die Trainingsdaten auswendig gelernt.
